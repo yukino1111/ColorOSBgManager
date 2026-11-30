@@ -19,8 +19,8 @@ android {
         applicationId = "io.github.yukino1111.colorosbgmanager"
         minSdk = 33
         targetSdk = 36
-        versionCode = ciVersionCode ?: 7
-        versionName = "1.1.4$ciVersionNameSuffix"
+        versionCode = ciVersionCode ?: 8
+        versionName = "1.1.5$ciVersionNameSuffix"
     }
 
     androidResources {
